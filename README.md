@@ -10,7 +10,7 @@
 
 Computer Science & Mathematics student at the **University of Florida**, minoring in Physics.
 
-I work where machine learning meets biology. My interests are computational biology, radiation immuno-oncology, and AI-driven drug development.
+I work where machine learning meets biology. My interests are computational biology, immuno-oncology, radiation oncology, and AI-driven drug development.
 
 - **Research in Liu Lab at the UF AI for Health Institute:** LLM-Wiki biomedical knowledge base and high-performance computing for protein design and drug discovery.
 - **Research in Shaw Lab at Moffitt Cancer Center:** bioinformatics, statistical analysis, and machine learning on multi-omic immuno-oncology datasets.
