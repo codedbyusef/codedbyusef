@@ -1,4 +1,4 @@
-"""Render GitHub stats, streak, language and research cards as SVG.
+"""Render GitHub stats, streak and language cards as SVG.
 
 Data comes from the GitHub REST and GraphQL APIs. The streak card needs a token
 (GraphQL), so it is skipped with a note when GH_TOKEN is missing.
@@ -128,18 +128,6 @@ def language_card(totals, top=6, width=860):
     return svg(width, 66 + 26 * len(top_langs) + 16, "".join(body))
 
 
-def research_card(items, width=860):
-    body = [f"<text x='24' y='38' {MONO} font-size='16' fill='{GREEN}'>Research &amp; community</text>"]
-    for i, item in enumerate(items):
-        y = 70 + i * 26
-        body.append(f"<text x='24' y='{y}' {MONO} font-size='14' fill='{DIM}'>{html.escape(item['label'])}</text>")
-        body.append(
-            f"<text x='{width - 24}' y='{y}' text-anchor='end' {MONO} font-size='14' "
-            f"fill='{TEXT}'>{html.escape(str(item['value']))}</text>"
-        )
-    return svg(width, 70 + 26 * len(items) + 16, "".join(body))
-
-
 def write(name, content):
     ASSETS.mkdir(parents=True, exist_ok=True)
     (ASSETS / name).write_text(content)
@@ -174,7 +162,6 @@ def main():
         print("GH_TOKEN not set: skipping streak card")
 
     write("langs-card.svg", language_card(languages))
-    write("research-card.svg", research_card(CONFIG.get("research", [])))
 
 
 if __name__ == "__main__":

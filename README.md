@@ -2,18 +2,19 @@
 
 # Youssef Alhamzawi
 
-`computational biology` · `immuno-oncology` · `machine learning` · `AI-driven drug development`
+`computational biology` · `immuno-oncology` · `machine learning` · `AI-driven drug development` · `protein design` · `molecular dynamics`
 
 </div>
 
 ---
 
-Computer Science & Mathematics student at the **University of Florida**, minoring in Philosophy.
+Computer Science & Mathematics student at the **University of Florida**, minoring in Physics.
 
 I work where machine learning meets biology. My interests are computational biology, radiation immuno-oncology, and AI-driven drug development.
 
-- **Research at Moffitt Cancer Center:** bioinformatics, statistical analysis, and machine learning on multi-omic immuno-oncology datasets.
-- **Research Coordinator at DSI:** connecting 2,000+ members with UF labs and summer research programs.
+- **Research in Liu Lab at the UF AI for Health Institute:** LLM-Wiki biomedical knowledge base and high-performance computing for protein design and drug discovery.
+- **Research in Shaw Lab at Moffitt Cancer Center:** bioinformatics, statistical analysis, and machine learning on multi-omic immuno-oncology datasets.
+- **Research Coordinator at DSI:** research outreach, student mentorship, and faculty events connecting members with UF labs.
 
 ---
 
@@ -27,9 +28,5 @@ I work where machine learning meets biology. My interests are computational biol
 </p>
 
 <p align="center">
-  <img src="assets/research-card.svg" alt="Research and community" width="860" />
-</p>
-
-<p align="center">
-  <sub>Stats and the hero structure regenerate weekly from <code>scripts/</code> via GitHub Actions.</sub>
+  <sub>Stats regenerate weekly from <code>scripts/</code> via GitHub Actions.</sub>
 </p>
